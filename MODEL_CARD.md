@@ -7,9 +7,10 @@
 # Inputs: price, platforms, languages (and audio), genres, amount of screenshots and the short description on the store page presentation, required age
 # The threshold of a "hit" is 10%
 # Tested on test data:
-# Accuracy: 0.8
-# Precision: 0.7
+# Accuracy: 0.78
+# Precision: 0.65
 # Recall: 0.25
+# F1: 0.41
 # Regression model:
 # Test MAE:  1.6
 # Test R2:  0.3
